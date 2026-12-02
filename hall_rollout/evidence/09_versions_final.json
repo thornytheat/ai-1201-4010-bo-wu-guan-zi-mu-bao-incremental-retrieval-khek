@@ -1,0 +1,31 @@
+{
+  "http_status": 200,
+  "response": {
+    "versions": [
+      {
+        "at": 12000,
+        "cursor": 4,
+        "generation": 4,
+        "operation": "publish"
+      },
+      {
+        "at": 12000,
+        "cursor": 3,
+        "generation": 3,
+        "operation": "publish"
+      },
+      {
+        "at": 10600,
+        "cursor": 2,
+        "generation": 2,
+        "operation": "publish"
+      },
+      {
+        "at": 7200,
+        "cursor": 1,
+        "generation": 1,
+        "operation": "publish"
+      }
+    ]
+  }
+}

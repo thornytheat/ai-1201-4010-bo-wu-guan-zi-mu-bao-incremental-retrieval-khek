@@ -1,0 +1,457 @@
+{
+  "_comment": "展厅规则换版试查台账（按任务题面构建的可复跑场景）。时间为仓库演示时钟约定的整数秒：7200 基线版次生效；10000 为四号厅往期场次试查时刻；10600 迟到档案入库（记录倒填 updated=9900）；12000 为本次试查固定时钟。",
+  "actor": "caption-desk",
+  "roles": ["media-archive"],
+  "clock": 12000,
+  "effective": 7200,
+  "trial_query": {
+    "text": "潮汐船影 Tidal Ships",
+    "context": {
+      "language": "zh-hans",
+      "format": "srt",
+      "fps": 25,
+      "device": "dcp",
+      "max_drift_ms": 150
+    },
+    "limit": 20
+  },
+  "past_session": {
+    "at": 10000,
+    "hall": "hall-4",
+    "query": {
+      "text": "潮汐船影 Tidal Ships",
+      "context": {
+        "language": "zh-hans",
+        "format": "srt",
+        "fps": 25,
+        "device": "dcp",
+        "max_drift_ms": 150,
+        "zone": "hall-4"
+      },
+      "limit": 20
+    },
+    "must_not_hit": ["arc-h4-late"],
+    "must_hit": ["arc-h4-past-proof"]
+  },
+  "rollout_policy": {
+    "decision_at": 12000,
+    "proof_freeze_at": 12600,
+    "switch_at": 13200,
+    "rationale": "本批在 12000 试查后定版，12600 为各厅校样冻结截止，13200 为新规则版切换时刻；单厅可换需本校样在冻结前齐全且首场轮映不早于切换时刻。不等待全部展厅校样，避免先开场展厅错过换版。"
+  },
+  "halls": [
+    {
+      "zone": "hall-1",
+      "name": "一号厅·星幕厅",
+      "first_show_at": 12900,
+      "proofs_ready_at": 12700,
+      "proof_ids": ["proof-h1-main"],
+      "note": "最先开场；校样 12700 才齐（晚于冻结 12600），首场 12900 早于切换 13200"
+    },
+    {
+      "zone": "hall-2",
+      "name": "二号厅·银海厅",
+      "first_show_at": 14000,
+      "proofs_ready_at": 11800,
+      "proof_ids": ["proof-h2-main", "proof-h2-backup"],
+      "note": "校样早齐，首场在切换之后"
+    },
+    {
+      "zone": "hall-3",
+      "name": "三号厅·潮汐厅",
+      "first_show_at": 14500,
+      "proofs_ready_at": 11900,
+      "proof_ids": ["proof-h3-main", "proof-h3-marginal"],
+      "note": "时序合格；边际校样 proof-h3-marginal 可靠性 0.36，旧规则下限 0.18 可签发，新规则下限 0.40 会漏掉"
+    },
+    {
+      "zone": "hall-4",
+      "name": "四号厅·流光厅",
+      "first_show_at": 15000,
+      "proofs_ready_at": 12000,
+      "proof_ids": ["proof-h4-main"],
+      "note": "其往期场次有迟到倒填档案 arc-h4-late，按到达时钟在该场试查中排除"
+    },
+    {
+      "zone": "hall-5",
+      "name": "五号厅·云幕厅",
+      "first_show_at": 15500,
+      "proofs_ready_at": 12100,
+      "proof_ids": ["proof-h5-main", "proof-h5-alt"],
+      "note": "校样充分、质量高，新旧规则均签发"
+    }
+  ],
+  "rule_packs": {
+    "old": {
+      "query_budget": {"text_tokens": 100, "expanded_tokens": 180, "cross_zone": true},
+      "conversation": {"max_questions": 3, "pronouns": ["it", "that", "this", "what about", "then", "same"], "omit": ["please", "what", "about", "and"]},
+      "retrieval": {"min_similarity": 0.12, "budget": 40},
+      "ranking": {"minimum_score": 0.0, "fresh_seconds": 86400, "group_cap": 2, "reliability_floor": 0.18}
+    },
+    "new": {
+      "query_budget": {"text_tokens": 100, "expanded_tokens": 180, "cross_zone": true},
+      "conversation": {"max_questions": 3, "pronouns": ["it", "that", "this", "what about", "then", "same"], "omit": ["please", "what", "about", "and"]},
+      "retrieval": {"min_similarity": 0.35, "budget": 40},
+      "ranking": {"minimum_score": 0.2, "fresh_seconds": 86400, "group_cap": 2, "reliability_floor": 0.40}
+    }
+  },
+  "initial": {
+    "records": [
+      {
+        "id": "proof-h1-main",
+        "label": "潮汐船影 · 一号厅星幕厅校样",
+        "group": "hall-proof",
+        "text": "潮汐船影 Tidal Ships 一号厅中文字幕校样",
+        "tags": ["closed caption", "proof", "hall-1"],
+        "roles": [],
+        "begin": 7200,
+        "until": 20000,
+        "updated": 7200,
+        "meta": {
+          "language": "zh-hans",
+          "program": "潮汐船影 Tidal Ships",
+          "asset_ref": "ST-H1-PROOF-A",
+          "license_ref": "MUS-H1-C",
+          "container": "srt",
+          "fps": 25,
+          "drift_ms": 24,
+          "devices": ["dcp"],
+          "quality": 0.9,
+          "checks": 12,
+          "zone": "hall-1"
+        }
+      },
+      {
+        "id": "proof-h2-main",
+        "label": "潮汐船影 · 二号厅银海厅校样主版",
+        "group": "hall-proof",
+        "text": "潮汐船影 Tidal Ships 二号厅中文字幕校样主版",
+        "tags": ["closed caption", "proof", "hall-2"],
+        "roles": [],
+        "begin": 7200,
+        "until": 20000,
+        "updated": 7200,
+        "meta": {
+          "language": "zh-hans",
+          "program": "潮汐船影 Tidal Ships",
+          "asset_ref": "ST-H2-PROOF-A",
+          "license_ref": "MUS-H2-C",
+          "container": "srt",
+          "fps": 25,
+          "drift_ms": 18,
+          "devices": ["dcp"],
+          "quality": 0.92,
+          "checks": 14,
+          "zone": "hall-2"
+        }
+      },
+      {
+        "id": "proof-h2-backup",
+        "label": "潮汐船影 · 二号厅银海厅校样备版",
+        "group": "hall-proof",
+        "text": "潮汐船影 Tidal Ships 二号厅中文字幕校样备版",
+        "tags": ["closed caption", "proof", "hall-2", "backup"],
+        "roles": [],
+        "begin": 7200,
+        "until": 20000,
+        "updated": 7200,
+        "meta": {
+          "language": "zh-hans",
+          "program": "潮汐船影 Tidal Ships",
+          "asset_ref": "ST-H2-PROOF-B",
+          "license_ref": "MUS-H2-D",
+          "container": "srt",
+          "fps": 25,
+          "drift_ms": 40,
+          "devices": ["dcp"],
+          "quality": 0.7,
+          "checks": 6,
+          "zone": "hall-2"
+        }
+      },
+      {
+        "id": "proof-h3-main",
+        "label": "潮汐船影 · 三号厅潮汐厅校样主版",
+        "group": "hall-proof",
+        "text": "潮汐船影 Tidal Ships 三号厅中文字幕校样主版",
+        "tags": ["closed caption", "proof", "hall-3"],
+        "roles": [],
+        "begin": 7200,
+        "until": 20000,
+        "updated": 7200,
+        "meta": {
+          "language": "zh-hans",
+          "program": "潮汐船影 Tidal Ships",
+          "asset_ref": "ST-H3-PROOF-A",
+          "license_ref": "MUS-H3-C",
+          "container": "srt",
+          "fps": 25,
+          "drift_ms": 20,
+          "devices": ["dcp"],
+          "quality": 0.9,
+          "checks": 12,
+          "zone": "hall-3"
+        }
+      },
+      {
+        "id": "proof-h3-marginal",
+        "label": "潮汐船影 · 三号厅潮汐厅校样补校",
+        "group": "hall-proof",
+        "text": "潮汐船影 Tidal Ships 三号厅补校字幕，独立校验仅一轮",
+        "tags": ["closed caption", "proof", "hall-3", "marginal"],
+        "roles": [],
+        "begin": 7200,
+        "until": 20000,
+        "updated": 7200,
+        "meta": {
+          "language": "zh-hans",
+          "program": "潮汐船影 Tidal Ships",
+          "asset_ref": "ST-H3-PROOF-M",
+          "license_ref": "MUS-H3-M",
+          "container": "srt",
+          "fps": 25,
+          "drift_ms": 120,
+          "devices": ["dcp"],
+          "quality": 0.2,
+          "checks": 1,
+          "failures": 0,
+          "zone": "hall-3"
+        }
+      },
+      {
+        "id": "proof-h4-main",
+        "label": "潮汐船影 · 四号厅流光厅校样",
+        "group": "hall-proof",
+        "text": "潮汐船影 Tidal Ships 四号厅中文字幕校样",
+        "tags": ["closed caption", "proof", "hall-4"],
+        "roles": [],
+        "begin": 7200,
+        "until": 20000,
+        "updated": 7200,
+        "meta": {
+          "language": "zh-hans",
+          "program": "潮汐船影 Tidal Ships",
+          "asset_ref": "ST-H4-PROOF-A",
+          "license_ref": "MUS-H4-C",
+          "container": "srt",
+          "fps": 25,
+          "drift_ms": 25,
+          "devices": ["dcp"],
+          "quality": 0.9,
+          "checks": 10,
+          "zone": "hall-4"
+        }
+      },
+      {
+        "id": "arc-h4-past-proof",
+        "label": "潮汐船影 · 四号厅往期场次归档校样",
+        "group": "archive",
+        "text": "潮汐船影 Tidal Ships 四号厅往期场次归档字幕",
+        "tags": ["archive", "past-session", "hall-4"],
+        "roles": [],
+        "begin": 8000,
+        "until": 10500,
+        "updated": 8000,
+        "meta": {
+          "language": "zh-hans",
+          "program": "潮汐船影 Tidal Ships",
+          "asset_ref": "ST-H4-PAST-01",
+          "license_ref": "MUS-H4-P",
+          "container": "srt",
+          "fps": 25,
+          "drift_ms": 15,
+          "devices": ["dcp"],
+          "quality": 0.88,
+          "checks": 11,
+          "zone": "hall-4",
+          "session_at": 10000
+        }
+      },
+      {
+        "id": "proof-h5-main",
+        "label": "潮汐船影 · 五号厅云幕厅校样主版",
+        "group": "hall-proof",
+        "text": "潮汐船影 Tidal Ships 五号厅中文字幕校样主版",
+        "tags": ["closed caption", "proof", "hall-5"],
+        "roles": [],
+        "begin": 7200,
+        "until": 20000,
+        "updated": 7200,
+        "meta": {
+          "language": "zh-hans",
+          "program": "潮汐船影 Tidal Ships",
+          "asset_ref": "ST-H5-PROOF-A",
+          "license_ref": "MUS-H5-C",
+          "container": "srt",
+          "fps": 25,
+          "drift_ms": 12,
+          "devices": ["dcp"],
+          "quality": 0.95,
+          "checks": 16,
+          "zone": "hall-5"
+        }
+      },
+      {
+        "id": "proof-h5-alt",
+        "label": "潮汐船影 · 五号厅云幕厅校样异地备份",
+        "group": "hall-proof",
+        "text": "潮汐船影 Tidal Ships 五号厅中文字幕校样备份",
+        "tags": ["closed caption", "proof", "hall-5", "backup"],
+        "roles": [],
+        "begin": 7200,
+        "until": 20000,
+        "updated": 7200,
+        "meta": {
+          "language": "zh-hans",
+          "program": "潮汐船影 Tidal Ships",
+          "asset_ref": "ST-H5-PROOF-B",
+          "license_ref": "MUS-H5-D",
+          "container": "srt",
+          "fps": 25,
+          "drift_ms": 33,
+          "devices": ["dcp"],
+          "quality": 0.85,
+          "checks": 9,
+          "zone": "hall-5"
+        }
+      }
+    ],
+    "rules": [],
+    "signals": [],
+    "campaigns": [],
+    "exposures": [],
+    "config": {
+      "query_budget": {"text_tokens": 100, "expanded_tokens": 180, "cross_zone": true},
+      "conversation": {"max_questions": 3, "pronouns": ["it", "that", "this", "what about", "then", "same"], "omit": ["please", "what", "about", "and"]},
+      "retrieval": {"min_similarity": 0.12, "budget": 40},
+      "ranking": {"minimum_score": 0.0, "fresh_seconds": 86400, "group_cap": 2, "reliability_floor": 0.18}
+    },
+    "holds": []
+  },
+  "publication_plan": {
+    "late_archive": {
+      "label": "往期迟到档案（倒填日期）入库",
+      "envelope": {
+        "expected_cursor": 1,
+        "effective": 10600,
+        "patch": {
+          "changes": [
+            {
+              "action": "upsert",
+              "id": "arc-h4-late",
+              "at": 10600,
+              "record": {
+                "id": "arc-h4-late",
+                "label": "潮汐船影 · 四号厅往期场次迟到归档校样",
+                "group": "archive",
+                "text": "潮汐船影 Tidal Ships 四号厅往期场次迟到档案，档案员倒填了场次日期",
+                "tags": ["archive", "late-arrival", "backdated", "past-session", "hall-4"],
+                "roles": [],
+                "begin": 9900,
+                "until": 13000,
+                "updated": 9900,
+                "meta": {
+                  "language": "zh-hans",
+                  "program": "潮汐船影 Tidal Ships",
+                  "asset_ref": "ST-H4-LATE-01",
+                  "license_ref": "MUS-H4-L",
+                  "container": "srt",
+                  "fps": 25,
+                  "drift_ms": 30,
+                  "devices": ["dcp"],
+                  "quality": 0.8,
+                  "checks": 8,
+                  "zone": "hall-4",
+                  "claimed_session_at": 10000,
+                  "arrival_at": 10600
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "new_rules_trial": {
+      "label": "发布新召回/排序规则试查版次",
+      "envelope": {
+        "expected_cursor": 2,
+        "effective": 12000,
+        "patch": {
+          "config": {
+            "query_budget": {"text_tokens": 100, "expanded_tokens": 180, "cross_zone": true},
+            "conversation": {"max_questions": 3, "pronouns": ["it", "that", "this", "what about", "then", "same"], "omit": ["please", "what", "about", "and"]},
+            "retrieval": {"min_similarity": 0.35, "budget": 40},
+            "ranking": {"minimum_score": 0.2, "fresh_seconds": 86400, "group_cap": 2, "reliability_floor": 0.4}
+          }
+        }
+      }
+    },
+    "concurrent_catalog": {
+      "label": "试查期间另一操作员提交新目录并成功发布",
+      "envelope": {
+        "expected_cursor": 3,
+        "effective": 12000,
+        "patch": {
+          "changes": [
+            {
+              "action": "upsert",
+              "id": "cat-starlight-1",
+              "at": 12000,
+              "record": {
+                "id": "cat-starlight-1",
+                "label": "星河邮递 · 新目录节目一校样",
+                "group": "catalog",
+                "text": "星河邮递 Starlight Post 新轮映目录中文字幕",
+                "tags": ["catalog", "new-directory", "next-program"],
+                "roles": [],
+                "begin": 12000,
+                "until": 30000,
+                "updated": 12000,
+                "meta": {
+                  "language": "zh-hans",
+                  "program": "星河邮递 Starlight Post",
+                  "asset_ref": "ST-SL-01",
+                  "license_ref": "MUS-SL-1",
+                  "container": "srt",
+                  "fps": 24,
+                  "drift_ms": 10,
+                  "devices": ["dcp"],
+                  "quality": 0.81,
+                  "checks": 5
+                }
+              }
+            },
+            {
+              "action": "upsert",
+              "id": "cat-starlight-2",
+              "at": 12000,
+              "record": {
+                "id": "cat-starlight-2",
+                "label": "星河邮递 · 新目录节目二校样",
+                "group": "catalog",
+                "text": "星河邮递 Starlight Post 新轮映目录第二集中文字幕",
+                "tags": ["catalog", "new-directory", "next-program"],
+                "roles": [],
+                "begin": 12000,
+                "until": 30000,
+                "updated": 12000,
+                "meta": {
+                  "language": "zh-hans",
+                  "program": "星河邮递 Starlight Post",
+                  "asset_ref": "ST-SL-02",
+                  "license_ref": "MUS-SL-2",
+                  "container": "srt",
+                  "fps": 24,
+                  "drift_ms": 12,
+                  "devices": ["dcp"],
+                  "quality": 0.79,
+                  "checks": 4
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

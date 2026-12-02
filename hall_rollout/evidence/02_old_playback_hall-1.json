@@ -1,0 +1,285 @@
+{
+  "path": "/playback",
+  "request": {
+    "text": "潮汐船影 Tidal Ships",
+    "context": {
+      "language": "zh-hans",
+      "format": "srt",
+      "fps": 25,
+      "device": "dcp",
+      "max_drift_ms": 150,
+      "zone": "hall-1"
+    },
+    "limit": 20
+  },
+  "http_status": 200,
+  "response": {
+    "audit": {
+      "generation_proven": true,
+      "manual": false,
+      "operation_metrics": 3,
+      "record_reasons": 0,
+      "unique_references": 9
+    },
+    "audit_state": {
+      "checked_reasons": 0,
+      "has_operational_evidence": true,
+      "is_operational": true
+    },
+    "checks": [
+      "confirm-language-on-preview"
+    ],
+    "cursor": 2,
+    "details": {
+      "checked_packages": 9
+    },
+    "edition_digest": "c48487f0e4b44f5ed5f314f48cb2369d99817928e3b6d54b2346028bb105414d",
+    "exclusions": {},
+    "generation": 2,
+    "items": [
+      {
+        "drift_ms": 24,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h1-main",
+        "license": "MUS-H1-C",
+        "license_until": 20000,
+        "package": "ST-H1-PROOF-A"
+      },
+      {
+        "drift_ms": 12,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h5-main",
+        "license": "MUS-H5-C",
+        "license_until": 20000,
+        "package": "ST-H5-PROOF-A"
+      },
+      {
+        "drift_ms": 18,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h2-main",
+        "license": "MUS-H2-C",
+        "license_until": 20000,
+        "package": "ST-H2-PROOF-A"
+      },
+      {
+        "drift_ms": 25,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h4-main",
+        "license": "MUS-H4-C",
+        "license_until": 20000,
+        "package": "ST-H4-PROOF-A"
+      },
+      {
+        "drift_ms": 20,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h3-main",
+        "license": "MUS-H3-C",
+        "license_until": 20000,
+        "package": "ST-H3-PROOF-A"
+      },
+      {
+        "drift_ms": 33,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h5-alt",
+        "license": "MUS-H5-D",
+        "license_until": 20000,
+        "package": "ST-H5-PROOF-B"
+      },
+      {
+        "drift_ms": 30,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "arc-h4-late",
+        "license": "MUS-H4-L",
+        "license_until": 13000,
+        "package": "ST-H4-LATE-01"
+      },
+      {
+        "drift_ms": 40,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h2-backup",
+        "license": "MUS-H2-D",
+        "license_until": 20000,
+        "package": "ST-H2-PROOF-B"
+      },
+      {
+        "drift_ms": 120,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h3-marginal",
+        "license": "MUS-H3-M",
+        "license_until": 20000,
+        "package": "ST-H3-PROOF-M"
+      }
+    ],
+    "notes": [],
+    "operational_checks": {
+      "earliest_licence_cutoff": 13000,
+      "formats": {
+        "srt": [
+          "ST-H1-PROOF-A",
+          "ST-H5-PROOF-A",
+          "ST-H2-PROOF-A",
+          "ST-H4-PROOF-A",
+          "ST-H3-PROOF-A",
+          "ST-H5-PROOF-B",
+          "ST-H4-LATE-01",
+          "ST-H2-PROOF-B",
+          "ST-H3-PROOF-M"
+        ]
+      },
+      "largest_offset_ms": 120
+    },
+    "ordering": {
+      "metrics": {
+        "inspection_intervals": [
+          {
+            "checks": 12,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.8985,
+            "record": "proof-h1-main"
+          },
+          {
+            "checks": 16,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.94639,
+            "record": "proof-h5-main"
+          },
+          {
+            "checks": 14,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.92117,
+            "record": "proof-h2-main"
+          },
+          {
+            "checks": 10,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.88416,
+            "record": "proof-h4-main"
+          },
+          {
+            "checks": 12,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.8985,
+            "record": "proof-h3-main"
+          },
+          {
+            "checks": 9,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.8398,
+            "record": "proof-h5-alt"
+          },
+          {
+            "checks": 8,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.79219,
+            "record": "arc-h4-late"
+          },
+          {
+            "checks": 6,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.67859,
+            "record": "proof-h2-backup"
+          },
+          {
+            "checks": 1,
+            "evidence_ceiling": 0.78074,
+            "evidence_floor": 0,
+            "record": "proof-h3-marginal"
+          }
+        ],
+        "without_clearance": 0
+      },
+      "rejected": 0,
+      "synchronized_files_by_container": {
+        "srt": 9
+      },
+      "unsynchronized": 0
+    },
+    "reason": "",
+    "receipt": "459d5aca0e2110599bd581ef0dc42b437c1ea5011ba5a61402dce1402b6d4c64",
+    "retrieval": {
+      "channel_counts": {
+        "caption-trigram": 9
+      },
+      "index_digest": "ea025aceb850ec29981a0e008fa9e2e6b0493e0794942a5b9f8e44893382f7e4",
+      "recall_count": 9,
+      "term_coverage": {
+        "coverage": 1.0,
+        "covered_terms": 6,
+        "distinct_routes": 1,
+        "total_terms": 6,
+        "unmatched": []
+      }
+    },
+    "shift_readiness": {
+      "licensed_packages": 9,
+      "required_language": "zh-hans",
+      "sync_review": [
+        {
+          "frame_offset": 0.6,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H1-PROOF-A",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 0.3,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H5-PROOF-A",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 0.45,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H2-PROOF-A",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 0.625,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H4-PROOF-A",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 0.5,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H3-PROOF-A",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 0.825,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H5-PROOF-B",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 0.75,
+          "latest_exhibition_at": 12999,
+          "package_ref": "ST-H4-LATE-01",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 1.0,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H2-PROOF-B",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 3.0,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H3-PROOF-M",
+          "players_can_read": true
+        }
+      ]
+    },
+    "source_quarantine_count": 0,
+    "status": "release-caption-package"
+  }
+}

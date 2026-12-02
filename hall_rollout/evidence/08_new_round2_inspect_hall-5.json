@@ -1,0 +1,520 @@
+{
+  "path": "/playback/inspect",
+  "request": {
+    "text": "潮汐船影 Tidal Ships",
+    "context": {
+      "language": "zh-hans",
+      "format": "srt",
+      "fps": 25,
+      "device": "dcp",
+      "max_drift_ms": 150,
+      "zone": "hall-5"
+    },
+    "limit": 20
+  },
+  "http_status": 200,
+  "response": {
+    "gate": {
+      "active_withdrawals": {
+        "current": 0,
+        "global": 0,
+        "next_expiry": null,
+        "reason_counts": {}
+      },
+      "admitted": 11,
+      "limits": {
+        "at_risk_on_delay": 0,
+        "available_window_count": 11,
+        "max_open_seconds": 18000,
+        "minimum_slack": 999
+      },
+      "reason_counts": {},
+      "seen": 11,
+      "totals": {
+        "admitted": 11,
+        "diagnostics": {},
+        "eligible_fraction": 1.0,
+        "excluded": 0
+      }
+    },
+    "intake": {
+      "edition_digest": "1e64e79fb66fc4e9f46a8c32c0fc1c4797bfea0eb4ea1e9165cd77bc8aab1436",
+      "interpretation": {
+        "context_required": false,
+        "fits_question_budget": true,
+        "ignored_by_part": [
+          []
+        ],
+        "language": "zh-hans",
+        "parts": [
+          "潮汐船影 Tidal Ships"
+        ],
+        "question_count": 1,
+        "turn": 0
+      },
+      "notes": [],
+      "requested_at": 12000,
+      "search_terms": [
+        "潮",
+        "汐",
+        "船",
+        "影",
+        "tidal",
+        "ships"
+      ],
+      "source_spans": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          11,
+          16
+        ]
+      ]
+    },
+    "ranking": {
+      "cause": "",
+      "evidence": {
+        "metrics": {
+          "inspection_intervals": [
+            {
+              "checks": 16,
+              "evidence_ceiling": 1,
+              "evidence_floor": 0.94639,
+              "record": "proof-h5-main"
+            },
+            {
+              "checks": 9,
+              "evidence_ceiling": 1,
+              "evidence_floor": 0.8398,
+              "record": "proof-h5-alt"
+            },
+            {
+              "checks": 12,
+              "evidence_ceiling": 1,
+              "evidence_floor": 0.8985,
+              "record": "proof-h1-main"
+            },
+            {
+              "checks": 14,
+              "evidence_ceiling": 1,
+              "evidence_floor": 0.92117,
+              "record": "proof-h2-main"
+            },
+            {
+              "checks": 10,
+              "evidence_ceiling": 1,
+              "evidence_floor": 0.88416,
+              "record": "proof-h4-main"
+            },
+            {
+              "checks": 12,
+              "evidence_ceiling": 1,
+              "evidence_floor": 0.8985,
+              "record": "proof-h3-main"
+            },
+            {
+              "checks": 8,
+              "evidence_ceiling": 1,
+              "evidence_floor": 0.79219,
+              "record": "arc-h4-late"
+            },
+            {
+              "checks": 6,
+              "evidence_ceiling": 1,
+              "evidence_floor": 0.67859,
+              "record": "proof-h2-backup"
+            }
+          ],
+          "without_clearance": 1
+        },
+        "rejected": 1,
+        "synchronized_files_by_container": {
+          "srt": 8
+        },
+        "unsynchronized": 0
+      },
+      "funnel": {
+        "candidates": 9,
+        "dropped": 1,
+        "selected": 8
+      },
+      "recall_to_selection": 0.8888888888888888,
+      "results": [
+        {
+          "evidence": {
+            "checks": 16,
+            "freshness": 0.94444,
+            "inspection_support": 0.99,
+            "jaccard": 0.5,
+            "language_fit": 1.0,
+            "matched": [
+              "ships",
+              "tidal",
+              "影",
+              "汐",
+              "潮",
+              "船"
+            ],
+            "synchronization": {
+              "caption_container": "srt",
+              "frame_rate_difference": 0.0,
+              "frames_displaced": 0.3,
+              "requested_language": "zh-hans",
+              "requires_resync": false
+            }
+          },
+          "group": "hall-proof",
+          "id": "proof-h5-main",
+          "label": "潮汐船影 · 五号厅云幕厅校样主版",
+          "position": 1,
+          "routes": [
+            "caption-trigram"
+          ],
+          "score": 0.844144
+        },
+        {
+          "evidence": {
+            "checks": 9,
+            "freshness": 0.94444,
+            "inspection_support": 0.95385,
+            "jaccard": 0.4666666666666667,
+            "language_fit": 1.0,
+            "matched": [
+              "ships",
+              "tidal",
+              "影",
+              "汐",
+              "潮",
+              "船"
+            ],
+            "synchronization": {
+              "caption_container": "srt",
+              "frame_rate_difference": 0.0,
+              "frames_displaced": 0.825,
+              "requested_language": "zh-hans",
+              "requires_resync": false
+            }
+          },
+          "group": "hall-proof",
+          "id": "proof-h5-alt",
+          "label": "潮汐船影 · 五号厅云幕厅校样异地备份",
+          "position": 2,
+          "routes": [
+            "caption-trigram"
+          ],
+          "score": 0.831521
+        },
+        {
+          "evidence": {
+            "checks": 12,
+            "freshness": 0.94444,
+            "inspection_support": 0.975,
+            "jaccard": 0.5384615384615384,
+            "language_fit": 1.0,
+            "matched": [
+              "ships",
+              "tidal",
+              "影",
+              "汐",
+              "潮",
+              "船"
+            ],
+            "synchronization": {
+              "caption_container": "srt",
+              "frame_rate_difference": 0.0,
+              "frames_displaced": 0.6,
+              "requested_language": "zh-hans",
+              "requires_resync": false
+            }
+          },
+          "group": "hall-proof",
+          "id": "proof-h1-main",
+          "label": "潮汐船影 · 一号厅星幕厅校样",
+          "position": 3,
+          "routes": [
+            "caption-trigram"
+          ],
+          "score": 0.812727
+        },
+        {
+          "evidence": {
+            "checks": 14,
+            "freshness": 0.94444,
+            "inspection_support": 0.98222,
+            "jaccard": 0.5,
+            "language_fit": 1.0,
+            "matched": [
+              "ships",
+              "tidal",
+              "影",
+              "汐",
+              "潮",
+              "船"
+            ],
+            "synchronization": {
+              "caption_container": "srt",
+              "frame_rate_difference": 0.0,
+              "frames_displaced": 0.45,
+              "requested_language": "zh-hans",
+              "requires_resync": false
+            }
+          },
+          "group": "hall-proof",
+          "id": "proof-h2-main",
+          "label": "潮汐船影 · 二号厅银海厅校样主版",
+          "position": 4,
+          "routes": [
+            "caption-trigram"
+          ],
+          "score": 0.811967
+        },
+        {
+          "evidence": {
+            "checks": 10,
+            "freshness": 0.94444,
+            "inspection_support": 0.97143,
+            "jaccard": 0.5384615384615384,
+            "language_fit": 1.0,
+            "matched": [
+              "ships",
+              "tidal",
+              "影",
+              "汐",
+              "潮",
+              "船"
+            ],
+            "synchronization": {
+              "caption_container": "srt",
+              "frame_rate_difference": 0.0,
+              "frames_displaced": 0.625,
+              "requested_language": "zh-hans",
+              "requires_resync": false
+            }
+          },
+          "group": "hall-proof",
+          "id": "proof-h4-main",
+          "label": "潮汐船影 · 四号厅流光厅校样",
+          "position": 5,
+          "routes": [
+            "caption-trigram"
+          ],
+          "score": 0.811727
+        },
+        {
+          "evidence": {
+            "checks": 12,
+            "freshness": 0.94444,
+            "inspection_support": 0.975,
+            "jaccard": 0.5,
+            "language_fit": 1.0,
+            "matched": [
+              "ships",
+              "tidal",
+              "影",
+              "汐",
+              "潮",
+              "船"
+            ],
+            "synchronization": {
+              "caption_container": "srt",
+              "frame_rate_difference": 0.0,
+              "frames_displaced": 0.5,
+              "requested_language": "zh-hans",
+              "requires_resync": false
+            }
+          },
+          "group": "hall-proof",
+          "id": "proof-h3-main",
+          "label": "潮汐船影 · 三号厅潮汐厅校样主版",
+          "position": 6,
+          "routes": [
+            "caption-trigram"
+          ],
+          "score": 0.809944
+        },
+        {
+          "evidence": {
+            "checks": 8,
+            "freshness": 0.9838,
+            "inspection_support": 0.93333,
+            "jaccard": 0.45161290322580644,
+            "language_fit": 1.0,
+            "matched": [
+              "ships",
+              "tidal",
+              "影",
+              "汐",
+              "潮",
+              "船"
+            ],
+            "synchronization": {
+              "caption_container": "srt",
+              "frame_rate_difference": 0.0,
+              "frames_displaced": 0.75,
+              "requested_language": "zh-hans",
+              "requires_resync": false
+            }
+          },
+          "group": "archive",
+          "id": "arc-h4-late",
+          "label": "潮汐船影 · 四号厅往期场次迟到归档校样",
+          "position": 7,
+          "routes": [
+            "caption-trigram"
+          ],
+          "score": 0.798556
+        },
+        {
+          "evidence": {
+            "checks": 6,
+            "freshness": 0.94444,
+            "inspection_support": 0.88,
+            "jaccard": 0.5,
+            "language_fit": 1.0,
+            "matched": [
+              "ships",
+              "tidal",
+              "影",
+              "汐",
+              "潮",
+              "船"
+            ],
+            "synchronization": {
+              "caption_container": "srt",
+              "frame_rate_difference": 0.0,
+              "frames_displaced": 1.0,
+              "requested_language": "zh-hans",
+              "requires_resync": false
+            }
+          },
+          "group": "hall-proof",
+          "id": "proof-h2-backup",
+          "label": "潮汐船影 · 二号厅银海厅校样备版",
+          "position": 8,
+          "routes": [
+            "caption-trigram"
+          ],
+          "score": 0.783344
+        }
+      ],
+      "revision_to_order": {
+        "moved": [
+          {
+            "from": 7,
+            "key": "proof-h5-main",
+            "to": 1
+          },
+          {
+            "from": 8,
+            "key": "proof-h5-alt",
+            "to": 2
+          },
+          {
+            "from": 1,
+            "key": "proof-h1-main",
+            "to": 3
+          },
+          {
+            "from": 2,
+            "key": "proof-h4-main",
+            "to": 5
+          },
+          {
+            "from": 5,
+            "key": "proof-h3-main",
+            "to": 6
+          },
+          {
+            "from": 9,
+            "key": "arc-h4-late",
+            "to": 7
+          },
+          {
+            "from": 3,
+            "key": "proof-h2-backup",
+            "to": 8
+          }
+        ],
+        "removed": [
+          "proof-h3-marginal"
+        ]
+      },
+      "score_band": {
+        "gap": 0.0608,
+        "high": 0.844144,
+        "low": 0.783344,
+        "ties": 0
+      },
+      "selected": 8
+    },
+    "recall": {
+      "coverage_profile": {
+        "accepted_locales": [
+          "zh-hans"
+        ],
+        "base_language": "zh",
+        "compatible_language_count": 1
+      },
+      "generation": 4,
+      "language_matches": {
+        "different": 0,
+        "exact": 11,
+        "language-family": 0
+      },
+      "request_trigrams": 14,
+      "searchable_records": 11,
+      "trigram_overlap": {
+        "zh-hans": 4
+      }
+    },
+    "released_cursor": 4,
+    "source": {
+      "details": {
+        "inconsistent": 0,
+        "newest_event": 12000,
+        "oldest_event": 7200,
+        "states": {
+          "expired": [
+            "arc-h4-past-proof"
+          ],
+          "pending": [],
+          "published": [
+            "arc-h4-late",
+            "cat-starlight-1",
+            "cat-starlight-2",
+            "proof-h1-main",
+            "proof-h2-backup",
+            "proof-h2-main",
+            "proof-h3-main",
+            "proof-h3-marginal",
+            "proof-h4-main",
+            "proof-h5-alt",
+            "proof-h5-main"
+          ],
+          "withdrawn": []
+        }
+      },
+      "eligible_records": 11,
+      "generation": 4,
+      "quarantined": 0
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "path": "/publications",
+  "request": {
+    "expected_cursor": 1,
+    "effective": 10600,
+    "patch": {
+      "changes": [
+        {
+          "action": "upsert",
+          "id": "arc-h4-late",
+          "at": 10600,
+          "record": {
+            "id": "arc-h4-late",
+            "label": "潮汐船影 · 四号厅往期场次迟到归档校样",
+            "group": "archive",
+            "text": "潮汐船影 Tidal Ships 四号厅往期场次迟到档案，档案员倒填了场次日期",
+            "tags": [
+              "archive",
+              "late-arrival",
+              "backdated",
+              "past-session",
+              "hall-4"
+            ],
+            "roles": [],
+            "begin": 9900,
+            "until": 13000,
+            "updated": 9900,
+            "meta": {
+              "language": "zh-hans",
+              "program": "潮汐船影 Tidal Ships",
+              "asset_ref": "ST-H4-LATE-01",
+              "license_ref": "MUS-H4-L",
+              "container": "srt",
+              "fps": 25,
+              "drift_ms": 30,
+              "devices": [
+                "dcp"
+              ],
+              "quality": 0.8,
+              "checks": 8,
+              "zone": "hall-4",
+              "claimed_session_at": 10000,
+              "arrival_at": 10600
+            }
+          }
+        }
+      ]
+    }
+  },
+  "http_status": 201,
+  "response": {
+    "cursor": 2,
+    "digest": "c48487f0e4b44f5ed5f314f48cb2369d99817928e3b6d54b2346028bb105414d",
+    "generation": 2,
+    "quarantined": {
+      "reasons": {},
+      "total": 0
+    }
+  }
+}

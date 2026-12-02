@@ -1,0 +1,263 @@
+{
+  "path": "/playback",
+  "request": {
+    "text": "潮汐船影 Tidal Ships",
+    "context": {
+      "language": "zh-hans",
+      "format": "srt",
+      "fps": 25,
+      "device": "dcp",
+      "max_drift_ms": 150,
+      "zone": "hall-2"
+    },
+    "limit": 20
+  },
+  "http_status": 200,
+  "response": {
+    "audit": {
+      "generation_proven": true,
+      "manual": false,
+      "operation_metrics": 3,
+      "record_reasons": 0,
+      "unique_references": 8
+    },
+    "audit_state": {
+      "checked_reasons": 0,
+      "has_operational_evidence": true,
+      "is_operational": true
+    },
+    "checks": [
+      "confirm-language-on-preview"
+    ],
+    "cursor": 3,
+    "details": {
+      "checked_packages": 8
+    },
+    "edition_digest": "d590a8a930ca0f68c418f3d4d5bab6c795ae22e07f0460f5736a3d33fa43b773",
+    "exclusions": {},
+    "generation": 3,
+    "items": [
+      {
+        "drift_ms": 18,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h2-main",
+        "license": "MUS-H2-C",
+        "license_until": 20000,
+        "package": "ST-H2-PROOF-A"
+      },
+      {
+        "drift_ms": 12,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h5-main",
+        "license": "MUS-H5-C",
+        "license_until": 20000,
+        "package": "ST-H5-PROOF-A"
+      },
+      {
+        "drift_ms": 40,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h2-backup",
+        "license": "MUS-H2-D",
+        "license_until": 20000,
+        "package": "ST-H2-PROOF-B"
+      },
+      {
+        "drift_ms": 24,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h1-main",
+        "license": "MUS-H1-C",
+        "license_until": 20000,
+        "package": "ST-H1-PROOF-A"
+      },
+      {
+        "drift_ms": 25,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h4-main",
+        "license": "MUS-H4-C",
+        "license_until": 20000,
+        "package": "ST-H4-PROOF-A"
+      },
+      {
+        "drift_ms": 20,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h3-main",
+        "license": "MUS-H3-C",
+        "license_until": 20000,
+        "package": "ST-H3-PROOF-A"
+      },
+      {
+        "drift_ms": 33,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "proof-h5-alt",
+        "license": "MUS-H5-D",
+        "license_until": 20000,
+        "package": "ST-H5-PROOF-B"
+      },
+      {
+        "drift_ms": 30,
+        "format": "srt",
+        "fps": 25.0,
+        "id": "arc-h4-late",
+        "license": "MUS-H4-L",
+        "license_until": 13000,
+        "package": "ST-H4-LATE-01"
+      }
+    ],
+    "notes": [],
+    "operational_checks": {
+      "earliest_licence_cutoff": 13000,
+      "formats": {
+        "srt": [
+          "ST-H2-PROOF-A",
+          "ST-H5-PROOF-A",
+          "ST-H2-PROOF-B",
+          "ST-H1-PROOF-A",
+          "ST-H4-PROOF-A",
+          "ST-H3-PROOF-A",
+          "ST-H5-PROOF-B",
+          "ST-H4-LATE-01"
+        ]
+      },
+      "largest_offset_ms": 40
+    },
+    "ordering": {
+      "metrics": {
+        "inspection_intervals": [
+          {
+            "checks": 14,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.92117,
+            "record": "proof-h2-main"
+          },
+          {
+            "checks": 16,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.94639,
+            "record": "proof-h5-main"
+          },
+          {
+            "checks": 6,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.67859,
+            "record": "proof-h2-backup"
+          },
+          {
+            "checks": 12,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.8985,
+            "record": "proof-h1-main"
+          },
+          {
+            "checks": 10,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.88416,
+            "record": "proof-h4-main"
+          },
+          {
+            "checks": 12,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.8985,
+            "record": "proof-h3-main"
+          },
+          {
+            "checks": 9,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.8398,
+            "record": "proof-h5-alt"
+          },
+          {
+            "checks": 8,
+            "evidence_ceiling": 1,
+            "evidence_floor": 0.79219,
+            "record": "arc-h4-late"
+          }
+        ],
+        "without_clearance": 1
+      },
+      "rejected": 1,
+      "synchronized_files_by_container": {
+        "srt": 8
+      },
+      "unsynchronized": 0
+    },
+    "reason": "",
+    "receipt": "4698094933f664e701b201ba66023bd005352dba68d41dd697efb957fc428e30",
+    "retrieval": {
+      "channel_counts": {
+        "caption-trigram": 9
+      },
+      "index_digest": "5de90701b73bbba4589c1cf8bd40dae76e490c835e1ce0c9986ca2c28490edda",
+      "recall_count": 9,
+      "term_coverage": {
+        "coverage": 1.0,
+        "covered_terms": 6,
+        "distinct_routes": 1,
+        "total_terms": 6,
+        "unmatched": []
+      }
+    },
+    "shift_readiness": {
+      "licensed_packages": 8,
+      "required_language": "zh-hans",
+      "sync_review": [
+        {
+          "frame_offset": 0.45,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H2-PROOF-A",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 0.3,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H5-PROOF-A",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 1.0,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H2-PROOF-B",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 0.6,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H1-PROOF-A",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 0.625,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H4-PROOF-A",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 0.5,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H3-PROOF-A",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 0.825,
+          "latest_exhibition_at": 19999,
+          "package_ref": "ST-H5-PROOF-B",
+          "players_can_read": true
+        },
+        {
+          "frame_offset": 0.75,
+          "latest_exhibition_at": 12999,
+          "package_ref": "ST-H4-LATE-01",
+          "players_can_read": true
+        }
+      ]
+    },
+    "source_quarantine_count": 0,
+    "status": "release-caption-package"
+  }
+}

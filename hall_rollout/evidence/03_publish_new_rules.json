@@ -1,0 +1,53 @@
+{
+  "path": "/publications",
+  "request": {
+    "expected_cursor": 2,
+    "effective": 12000,
+    "patch": {
+      "config": {
+        "query_budget": {
+          "text_tokens": 100,
+          "expanded_tokens": 180,
+          "cross_zone": true
+        },
+        "conversation": {
+          "max_questions": 3,
+          "pronouns": [
+            "it",
+            "that",
+            "this",
+            "what about",
+            "then",
+            "same"
+          ],
+          "omit": [
+            "please",
+            "what",
+            "about",
+            "and"
+          ]
+        },
+        "retrieval": {
+          "min_similarity": 0.35,
+          "budget": 40
+        },
+        "ranking": {
+          "minimum_score": 0.2,
+          "fresh_seconds": 86400,
+          "group_cap": 2,
+          "reliability_floor": 0.4
+        }
+      }
+    }
+  },
+  "http_status": 201,
+  "response": {
+    "cursor": 3,
+    "digest": "d590a8a930ca0f68c418f3d4d5bab6c795ae22e07f0460f5736a3d33fa43b773",
+    "generation": 3,
+    "quarantined": {
+      "reasons": {},
+      "total": 0
+    }
+  }
+}

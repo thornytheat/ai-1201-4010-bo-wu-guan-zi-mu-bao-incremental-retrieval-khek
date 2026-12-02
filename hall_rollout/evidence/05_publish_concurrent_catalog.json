@@ -1,0 +1,89 @@
+{
+  "path": "/publications",
+  "request": {
+    "expected_cursor": 3,
+    "effective": 12000,
+    "patch": {
+      "changes": [
+        {
+          "action": "upsert",
+          "id": "cat-starlight-1",
+          "at": 12000,
+          "record": {
+            "id": "cat-starlight-1",
+            "label": "星河邮递 · 新目录节目一校样",
+            "group": "catalog",
+            "text": "星河邮递 Starlight Post 新轮映目录中文字幕",
+            "tags": [
+              "catalog",
+              "new-directory",
+              "next-program"
+            ],
+            "roles": [],
+            "begin": 12000,
+            "until": 30000,
+            "updated": 12000,
+            "meta": {
+              "language": "zh-hans",
+              "program": "星河邮递 Starlight Post",
+              "asset_ref": "ST-SL-01",
+              "license_ref": "MUS-SL-1",
+              "container": "srt",
+              "fps": 24,
+              "drift_ms": 10,
+              "devices": [
+                "dcp"
+              ],
+              "quality": 0.81,
+              "checks": 5
+            }
+          }
+        },
+        {
+          "action": "upsert",
+          "id": "cat-starlight-2",
+          "at": 12000,
+          "record": {
+            "id": "cat-starlight-2",
+            "label": "星河邮递 · 新目录节目二校样",
+            "group": "catalog",
+            "text": "星河邮递 Starlight Post 新轮映目录第二集中文字幕",
+            "tags": [
+              "catalog",
+              "new-directory",
+              "next-program"
+            ],
+            "roles": [],
+            "begin": 12000,
+            "until": 30000,
+            "updated": 12000,
+            "meta": {
+              "language": "zh-hans",
+              "program": "星河邮递 Starlight Post",
+              "asset_ref": "ST-SL-02",
+              "license_ref": "MUS-SL-2",
+              "container": "srt",
+              "fps": 24,
+              "drift_ms": 12,
+              "devices": [
+                "dcp"
+              ],
+              "quality": 0.79,
+              "checks": 4
+            }
+          }
+        }
+      ]
+    }
+  },
+  "http_status": 201,
+  "response": {
+    "cursor": 4,
+    "digest": "1e64e79fb66fc4e9f46a8c32c0fc1c4797bfea0eb4ea1e9165cd77bc8aab1436",
+    "generation": 4,
+    "quarantined": {
+      "reasons": {},
+      "total": 0
+    }
+  }
+}
